@@ -1,0 +1,8 @@
+{
+  "name": "Memoir Editor",
+  "description": "An editorial workspace that integrates with Gmail, Google Docs, and Google Drive to retrieve, curate, and assemble your writings into a cohesive memoir with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
